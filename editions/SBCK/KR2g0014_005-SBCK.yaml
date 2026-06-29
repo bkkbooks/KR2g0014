@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2g0014/SBCK/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 丞
+  hash: sha256:f39719b99c523f4d1b5ba724eb584253d22bfd22ef72a6c96833c3ea452cd0a4
+metadata:
+  title: 諸葛忠武書
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-08-24 22:34:34.284931'
+  source:
+    repository: kanripo
+    path: KR2g0014/KR2g0014_005.txt
+hash: sha256:596f4ac15be06fd40026682f448fef77ba5e431a3b6a330ed0a1868a04428bdc
